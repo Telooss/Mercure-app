@@ -2,7 +2,7 @@
 
 **Un lecteur musical de bureau pour Windows : les vrais sites de SoundCloud, Spotify et Apple Music dans un panneau, et un visuel liquide qui bouge avec le son.**
 
-### [Télécharger Mercure 0.3.0](https://raw.githubusercontent.com/Telooss/Mercure-app/main/Mercure-0.3.0-installation.exe)
+### [Télécharger Mercure 0.4.0](https://raw.githubusercontent.com/Telooss/Mercure-app/main/Mercure-0.4.0-installation.exe)
 
 Windows 11, 64 bits. Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur », car l'installateur n'a pas de certificat payant : « Informations complémentaires », puis « Exécuter quand même ».
 

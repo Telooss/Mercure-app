@@ -1,10 +1,10 @@
 {
-  "version": "0.3.0",
-  "pub_date": "2026-12-24T21:46:26.065Z",
+  "version": "0.4.0",
+  "pub_date": "2026-12-25T00:39:57.125Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTckpSTENOdjQyVWVMbm1udW1iREJIS2ZJQ0ZOSkZuSjZsSk5VMHU0a1RPdENwTTdFMkMwY2FvZWZWQlp3clJyRWR5Z2gwT1A2ZE9xMUpvVnRob0RBdjdoTGlYaUJ3MEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4NzE0CWZpbGU6TWVyY3VyZV8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKeTlUZkhmUDJ1aHI1UE5TaWlCSjBJdnorbWJnK1JBeHJlZWljNS9xMGtPRmdPdHdGMVR3S3JUcjZycFVsTVF0Y1AyZkkraXYyWWw0OU9mZ0VjbXAxQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/Telooss/Mercure-app/main/Mercure-0.3.0-installation.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTckpSTENOdjQyVVVEanF3Z1NIbkt4cnk4ZmUwWWVXa1Rzc1pib2lrWUhocTZzQ2tHdGtVbFZDSDVjL29PVEpjc0RlV2RCcHpVeFZsSEtLN2xHQzNmMk1tYThUbUxzT3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU5MTE4CWZpbGU6TWVyY3VyZV8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKMWUydjUyV1Ztd0JzWmJGVDJBd292YjZxZlFKS2tsUVp0RHpkcmRvZFlyQ0F6V0JzenhZL3FPNWEvcTRoVmNRQUNPQkhjTTZYMml5dVZGaGo2VGFoQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/Telooss/Mercure-app/main/Mercure-0.4.0-installation.exe"
     }
   }
 }
